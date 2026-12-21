@@ -4,7 +4,7 @@ BetterPhoenix is a client mod for Discord Phoenix, Discord's new native desktop 
 
 BetterPhoenix never changes Discord's files. It starts Discord with the mod loaded, so a Discord update does not undo it, and starting Discord the normal way gives you stock Discord.
 
-**[Download for Windows (x86-64)](https://dl.ai-slave.pro/latest/BetterPhoenix-windows-x86_64.zip)** · [All releases](https://github.com/Lucy-is-Juicy/BetterPhoenix/releases) · [Discord server](https://discord.gg/sZPpPbTgkK)
+**[Download for Windows (x86-64)](https://dl.ai-slave.pro/latest/BetterPhoenix-windows-x86_64.zip)** · [All releases](https://github.com/Lucy-is-Juicy/BetterPhoenix/releases) · Discord server
 
 ## Install
 
