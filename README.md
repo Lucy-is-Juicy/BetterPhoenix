@@ -1,174 +1,285 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+  <img src="assets/logo-light.svg" width="112" alt="BetterPhoenix logo">
+</picture>
+
 # BetterPhoenix
 
-BetterPhoenix is a client mod for Discord Phoenix, Discord's new native desktop client. It adds plugins, themes and settings that stock Discord does not have, all managed from a BetterPhoenix section inside Discord's own settings. If you have used Vencord or BetterDiscord, it is the same idea for Phoenix.
+**Discord Phoenix, the way you would have built it.**
 
-BetterPhoenix never changes Discord's files. It starts Discord with the mod loaded, so a Discord update does not undo it, and starting Discord the normal way gives you stock Discord.
+More than 40 built-in features, over 60 optional plugins and a theme browser,<br>
+all inside Discord's own settings.
 
-**[Download for Windows (x86-64)](https://dl.ai-slave.pro/latest/BetterPhoenix-windows-x86_64.zip)** · [All releases](https://github.com/Lucy-is-Juicy/BetterPhoenix/releases) · Discord server
+### [Download for Windows](https://dl.ai-slave.pro/latest/BetterPhoenix-windows-x86_64.zip)
+
+[Install](#install) · [The essentials](#the-essentials) · [Built-in features](#built-in-features) · [Plugins](#plugins) · [Write your own](#write-your-own) · [Good to know](#good-to-know) · [All releases](https://github.com/Lucy-is-Juicy/BetterPhoenix/releases)
+
+</div>
+
+---
+
+Phoenix is Discord's new native desktop client: quick, light, and missing a lot of what people used to add with Vencord or BetterDiscord. BetterPhoenix brings that back. Read the message someone just deleted. Move your servers to the top of the window. Make your voice an octave deeper before you say hello. Or just hide the Gift button and never think about it again.
+
+Every feature starts switched off and no plugin is installed until you pick it, so Discord stays as you know it until you decide otherwise. BetterPhoenix never changes Discord's files either. It loads alongside Discord, a Discord update does not undo it, and opening Discord the normal way still gives you plain Discord.
 
 ## Install
 
-1. Close Discord.
-2. Download the zip above and unzip it anywhere.
-3. Double-click `BetterPhoenix.cmd`. The first run installs BetterPhoenix into `%LOCALAPPDATA%\BetterPhoenix`, adds Start Menu and Desktop shortcuts, and downloads the loader. If Discord Phoenix is not installed, it offers to install it for you.
-4. From then on, start Discord with the **BetterPhoenix** shortcut. You can delete the unzipped folder.
-5. In Discord, open Settings, then **BetterPhoenix**, and install the plugins you want from the **Plugin Browser**. None are installed until you pick them. The zip also carries every plugin in its `plugins` folder, for **Install from File**.
+1. Quit Discord.
+2. [Download the zip](https://dl.ai-slave.pro/latest/BetterPhoenix-windows-x86_64.zip), unzip it and open **BetterPhoenix Setup.exe**.
+3. Choose your Discord, how BetterPhoenix starts, and any plugins you already know you want. No Discord Phoenix yet? Setup downloads it from Discord's servers.
+4. From now on, start Discord with the **BetterPhoenix** shortcut. The first start on a new Discord version can take a few minutes.
+5. In Discord, open **Settings**, then **BetterPhoenix**, and start switching things on.
 
-If Windows SmartScreen warns about the launcher, choose **More info**, then **Run anyway**. BetterPhoenix updates itself after that, and plugin updates are applied from its settings.
+BetterPhoenix keeps itself up to date after that. If Windows SmartScreen stops the setup, choose **More info**, then **Run anyway**.
 
-To check a download, compare it with the checksum published beside it (the same link with `.sha256` added):
+<details>
+<summary>Check your download</summary>
+
+<br>
+
+Compare the zip with the checksum published beside it (the same link with `.sha256` added):
 
 ```powershell
 Get-FileHash BetterPhoenix-windows-x86_64.zip -Algorithm SHA256
 ```
 
-To remove BetterPhoenix, run `%LOCALAPPDATA%\BetterPhoenix\betterphoenix.exe --uninstall`. That removes the shortcuts and BetterPhoenix's own folder, and leaves Discord and your login alone.
+</details>
 
-## What BetterPhoenix adds to Discord
+<details>
+<summary>Uninstall</summary>
 
-### Inside Discord
+<br>
 
-- **A BetterPhoenix section in Settings**, at the top of the settings sidebar, split into Appearance, System, Developer and Help pages.
-- **Plugins page**: turn each plugin on or off, change its settings, see what it is allowed to reach, update it, or remove it.
-- **Plugin Browser**: install any of the plugins below with one click.
-- **Install from File and Install from URL**: add a plugin of your own from a `.js` or `.wasm` file or an HTTPS link.
-- **Themes**: import `.theme.css` themes, or pick one in the theme browser, which lists the community themes of [Ultracord](https://ultracord.dev/) with search, a dark and light filter and a preview of each one. Animated shader backgrounds are supported too.
-- **Server list at the top or bottom**: move the server list from the left into a row along the top or bottom of the window, with its own height, icon size, spacing, alignment and direction. Every size can also be set to an exact number of pixels.
-- **User panel layout**: put Mute, Deafen, Settings and the plugins' buttons beside your name, or on a row of their own above or below it.
-- **Updater**: checks for new versions of BetterPhoenix and its plugins and applies them, and offers the Discord build BetterPhoenix was tested with.
-- **Startup options**: start BetterPhoenix when you sign in to Windows, optionally minimized to the tray. Discord's own "Open on startup" switch keeps working.
-- **Safe mode**: restart Discord without plugins from settings when a plugin misbehaves. The **BetterPhoenix (access gate only)** shortcut also starts Discord with no plugins at all.
-- **Patch health**: when a Discord update breaks part of BetterPhoenix, that part turns itself off and settings name what is off, while the rest keeps working.
-- **Staff unlock** (optional): shows Discord's staff-only settings, experiments and developer menus.
-- **DevTools**: `Ctrl+Shift+X` opens a console that shows plugin logs and runs JavaScript, and a network view of Discord's API requests (tokens masked).
+Open **BetterPhoenix Setup.exe** again and choose **Uninstall**, or run `%LOCALAPPDATA%\BetterPhoenix\betterphoenix.exe --uninstall`. That removes BetterPhoenix, its settings and its shortcuts. Discord itself is left alone.
 
-### Plugins
+</details>
 
-Install them from the Plugin Browser in Settings, BetterPhoenix. Each one asks only for the access it needs, and its page shows what that is.
+## The essentials
 
-**Messages**
+The parts of BetterPhoenix that shape the whole app. Right-click the settings button next to your name to jump straight to any of its pages.
 
-| Plugin | What it does |
+| Feature | What it does for you |
 |---|---|
-| Anonymise File Names | Gives your uploaded files random names, keeping their extensions |
-| Block Keywords | Hides messages containing words or patterns you choose |
-| Clean Chat | Hides system messages such as joins, boosts, pins, threads and follows |
-| Clear URLs | Removes tracking parameters from links you send and receive |
-| Ctrl Enter Send | Enter starts a new line and Ctrl+Enter sends |
-| DeArrow | Replaces YouTube titles and thumbnails in embeds using DeArrow |
-| Emoji Spam | Reacts to a message with a series of emojis, or spells a word in letter emojis |
-| Fix Embeds | Rewrites X/Twitter, Instagram, TikTok and other links so their embeds work |
-| Ghost Ping Logger | Tells you when a message that pinged you is deleted, or edited so it no longer pings you |
-| Message Latency | Marks messages that took long to send with a clock in their header |
-| Message Logger | Keeps deleted messages and edit history, saves them with their files to a folder, and lists them on a Saved Messages page with search |
-| Message Tags | Saves text as tags that `/name` sends or a shortcut types, with `{{name}}` and `{{name=default}}` fill-ins |
-| No Blocked Messages | Hides messages from blocked (and optionally ignored) users completely |
-| No Reply Mention | Stops your replies from pinging the person you reply to |
-| Quick Delete | Deletes your message without asking to confirm |
-| Quick Mention | Adds Quick Mention to the message menu |
-| Reverse Image Search | Searches the web for an image in a message, from the message menu |
-| Send And Forget | Stays in the current channel after you forward a message |
-| Send Timestamps | Turns a time in backticks, like `13:37` or `1:37pm`, into a Discord timestamp |
-| Silent Edit | Edits your message without the "(edited)" mark, by posting the new text and deleting the old message |
-| Silent Message Toggle | Sends messages without notifying anyone, always or when they start with a prefix |
-| Silent Typing | Stops Discord from telling others you are typing |
-| Spoiler Mode | Adds a toggle that marks everything you send as a spoiler |
-| Text Replace | Rewrites your outgoing messages with find and replace rules |
-| Translate | Translates messages from the message menu, every message in channels you pick, or what you send, using Google, Microsoft, DeepL, Groq or Kagi |
-| Unsuppress Embeds | Hides or brings back embeds on messages from the message menu |
-| View Raw | Opens a message's raw text and JSON in a viewer |
-| Voice Messages To Text | Turns a voice message into text with Groq's Whisper (your own Groq key), from the message menu |
+| **Movable server list** | Lay your servers out in a row along the top or bottom of the window. Set the height, icon size and spacing down to the pixel, then choose the alignment and direction. |
+| **User panel layout** | Keep Mute, Deafen and Settings beside your name, or give them a row of their own above or below it. |
+| **Declutter** | One switch each for Nitro, Shop, Quests, Library, the promoted quest card, the Gift button, the arrows next to Mute and Deafen, the billing pages, and the badges and Orbs in your account menu. |
+| **Themes** | Bring your own `.theme.css` from a file or a link, or pick one from the Theme Browser, which lists [Ultracord's](https://ultracord.dev/) community themes with previews, search, and dark and light filters. |
+| **Plugin Browser** | Every plugin below, sorted into categories and one click away. You can add other people's plugin repositories too. |
+| **Backup and restore** | Save your Discord settings, BetterPhoenix settings, plugins and themes to one file, and put them back on this computer or the next one. Keep it in a cloud folder and it can update itself once a day. API keys and saved messages stay out of it. |
+| **Updates** | Looks for new versions of BetterPhoenix and your plugins every hour and tells you once about each. A What's New window shows what changed. |
+| **Startup** | Open Discord with BetterPhoenix when you sign in to Windows, tucked away in the tray if you like. |
+| **Safe mode** | Something acting up? Restart Discord with every plugin off for one start. Your choices are kept. |
+| **Patch health** | If a Discord update breaks one part of BetterPhoenix, that part switches itself off and settings tell you which. The rest carries on. |
+| **DevTools** | `Ctrl+Shift+X` opens a console with live plugin logs, a place to run JavaScript, and a view of Discord's own network requests. |
+| **Staff unlock** | Opens Discord's staff-only settings, experiments and developer menus. For the curious. |
 
-**Media, GIFs and reactions**
+## Built-in features
 
-| Plugin | What it does |
+These come with BetterPhoenix, so there is nothing to install. Flip their switches under **Settings, BetterPhoenix, Features**.
+
+### Reading and finding
+
+| Feature | What it does for you |
 |---|---|
-| Always Super | Sends every reaction you add as a super reaction |
-| Bigger Stream Preview | Opens the preview of someone's stream full size from the menu on them |
-| Blur NSFW | Blurs images, videos and GIFs in NSFW channels until clicked |
-| Favorite Anything | Adds the GIF favorite star to images, image links and videos |
-| GIF Names | Names your GIFs so `:name:` in a message sends them, with a library of every name |
-| GIF Paste | Puts a GIF chosen in the picker into the message box instead of sending it |
-| GIF Shuffle | Adds a button to the GIF picker that sends a random favorite GIF |
-| Image Zoom | Hold the mouse button on an opened picture to magnify it. Scroll to zoom, or with Shift to resize the lens |
-| More Quick Reactions | Shows more quick reactions in the message hover bar |
-| View Icons | Lets you copy and save avatars opened in the media viewer |
+| **Message Logger** | Deleted does not have to mean gone. Keeps deleted messages, earlier versions of edited ones and their files, all in a log you can filter and browse by day. It marks ghost pings and can notify you about them. You choose which servers and chats it covers. |
+| **AI Companion** | A second pair of eyes for busy chats. Drafts replies, polishes what you typed, and summarizes, explains or translates a conversation. It can also search and act in Discord for you, but only in the ways you allow, and it asks before every action. Bring your own key for Anthropic, OpenAI, Gemini, Groq or DeepSeek, or run a model on your own computer. |
+| **Better Search** | The filters Discord's search box leaves out: who a message replies to, which role it mentions, what its link preview says and more. Build a search in a window instead of memorizing syntax. |
+| **Message Link Previews** | A link to a message shows that message right below it, with its author, text and first picture. Only for chats you can open. |
+| **Clean Chat** | Hides the noise between messages: joins, boosts, pins, new threads and follows. |
+| **Hide Media** | Folds away the pictures, files, stickers and link previews of a single message. Only you see the change. |
+| **Voice Messages to Text** | Read a voice message instead of playing it. Uses Groq's Whisper with your own Groq key. |
+| **Voice Download** | Saves a voice message as a file. |
+| **Search Engine** | Makes "Search with Google" open DuckDuckGo, Bing, Brave, Ecosia, Kagi, Startpage or any other site you prefer. |
 
-**People and servers**
+### Writing and sending
 
-| Plugin | What it does |
+| Feature | What it does for you |
 |---|---|
-| Always Expand Roles | Always expands the role list in profile popouts |
-| Birthdays | Remembers birthdays you set from someone's menu and tells you on the day |
-| Copy User URLs | Adds Copy User URL to user and message menus |
-| Friend Invites | Makes, lists and revokes friend invite links with `/friend-invites` |
-| GitHub Repos | Adds a GitHub tab to profiles that lists the repositories of the linked GitHub account |
-| Global Badges | Shows badges from other Discord client mods on profiles |
-| Member Count | Shows how many members a server has, and how many are online, in its tooltip in the server list |
-| New Guild Settings | Applies your mute and notification settings to servers you join |
-| Platform Indicators | Shows which devices people are online from: desktop, mobile, web or console |
-| Questify | Notifies you of new and finished quests, and hides the ones you don't want |
-| Read All | Adds a button under Home in the server list that marks every server as read |
-| Server Details | Adds Server Info to a server's menu, with its details and which friends, blocked and ignored users are in it |
-| Server List Indicators | Shows online friend and server counts under Home in the server list |
-| Session Notifier | Notifies you when your account signs in on a new device |
-| Show Me Your Name | Shows people's usernames next to their nicknames and display names |
-| Show Timeout Duration | Shows how long someone's timeout has left beside their name |
-| Valid User | Fixes mentions of people Discord hasn't loaded showing up as @unknown-user |
+| **Message Presets** | Your own slash commands for the things you send all the time: text, GIFs or photos. They can pick at random, fill in the date or a name, and ask you for the rest. |
+| **Message Preview** | See how your message will look while you are still typing it. |
+| **Quick Reply** | `Ctrl` and the up or down arrow walk through the chat and reply as you go. Add `Shift` to edit your own messages. No mouse needed. |
+| **No Reply Mention** | Replies start with the ping off. Turn it on for one reply, or choose people and servers to always or never ping. |
+| **Add Attachments** | Forgot the file? Add it to the message you already sent. |
+| **Silent Edit** | Fixes a message without leaving the "(edited)" mark, by posting the new text and deleting the old message. |
+| **Silent Delete** | Deletes your message so that other people's message loggers keep a blank one. It can also clear your latest messages in a chat, slowly and only after asking, since mass deleting can get an account flagged. |
+| **Unindent** | Code pasted from the middle of a file starts at the left again. |
+| **Spotify Share** | Type `/track`, `/album` or `/artist` to share what you are listening to. |
 
-**Voice, calls and activity**
+### Pictures, video and fun
 
-| Plugin | What it does |
+| Feature | What it does for you |
 |---|---|
-| Call Timer | Shows how long you have been in a voice call |
-| Custom RPC | Shows an activity of your own on your profile |
-| Disable Call Idle | Stops Discord from leaving a DM call after 3 minutes alone, and from moving or disconnecting you for being idle |
-| Double Click Voice Channel | Joins a voice channel on a double click instead of a single click |
-| Game Activity Toggle | Adds a game activity button next to Mute. Shift+click it to toggle your Spotify activity |
-| Ignore Calls | Silences incoming calls from people or DMs you pick, or every call |
-| No Accidental Calls | Hides the call buttons at the top of a DM, so a stray click can't ring someone |
-| Notification Volume | Plays notification, call and other app sounds quieter |
-| Spotify Tweaks | Keeps Spotify playing while you talk in voice, keeps its activity while you are idle, and can offer Listen Along without Premium |
-| Stream Codec Selector | Picks your preferred video and audio codecs for streams, and a fallback video codec |
-| Voice Indicator | Shows a speaker icon next to anyone in a voice channel you can see |
+| **Image Zoom** | Hold the mouse button on an open picture for a magnifying glass. Scroll to zoom, or hold `Shift` and scroll to resize the lens. |
+| **Picture in Picture** | A video keeps playing in a small window while you scroll on or switch channels. |
+| **Better YouTube Embeds** | Plays YouTube videos in chat without ads, and gives videos that refuse to play in Discord a second try. |
+| **Clone Emoji** | See a custom emoji you like? Add it to a server where you are allowed to add emojis. |
+| **Petpet** | `/petpet` sends a GIF of a hand lovingly patting someone's avatar, or any picture of yours. Essential. |
 
-**Interface and privacy**
+### Voice
 
-| Plugin | What it does |
+| Feature | What it does for you |
 |---|---|
-| Better Folders | Shows open server folders in a column beside the server list, and opens or closes folders as you move between servers |
-| Better Settings | Opens and closes settings without the fade |
-| Collapse Channels | Collapses the channel list and brings it back, from a header button or a shortcut |
-| Crash Handler | Starts Discord again after it crashes |
-| Custom Folder Icons | Shows a picture from a link in place of a server folder's grid of icons |
-| Desktop Themes | Applies `.theme.css` themes live |
-| Font Changer | Changes Discord's fonts |
-| Hide Composer Buttons | Hides extra buttons in the message bar (Gift, Voice Message and others) |
-| No Ads | Hides Nitro, Shop and Quests in the DM list, the promoted quest card and the Gift button |
-| No Animations | Turns off various Discord animations |
-| No F1 | Stops F1 from opening Discord's help page |
-| No Pending Count | Hides the badge counts of incoming friend requests and message requests |
-| No Profile Themes | Removes profile themes, effects, avatar decorations and name styles |
-| No Telemetry | Blocks Discord's analytics events and client metrics |
-| Pin DMs | Pins DMs and group DMs into collapsible colored categories |
-| Plain Folder Icons | Shows a plain folder icon on collapsed server folders instead of their servers' icons |
-| Silent Leave | Leaves a group DM without telling the others |
-| TapTap | Double-click a message to reply, or your own to edit it |
-| Typing Indicator | Shows a typing icon on a channel in the channel list while someone types in it |
+| **Voice Changer** | Sound higher, deeper, like a robot or like you are calling from a canyon. A button next to Mute turns it on and off. |
+| **Soundboard to Voice** | Plays soundboard sounds through your microphone, and gives you a soundboard for your own audio files with a shortcut for each. |
+| **Voice Narrator** | Says out loud who joins, leaves or moves, in one of Windows' voices. Only you hear it. |
 
-### Your own plugins
+### People and your profile
 
-You can write a plugin as a single JavaScript file and install it with **Install from File** or **Install from URL** on the Plugins page. The plugin's page has **Edit Code**, which opens its source and reloads it when you save, and `Ctrl+Shift+X` shows its log lines. A plugin gets only the permissions it declares, and its page lists them.
+| Feature | What it does for you |
+|---|---|
+| **Custom Game Activity** | Shows a game you pick as what you are playing, with an Xbox, PlayStation or phone badge if you want one. Discord's rules may not allow showing a game you are not playing. |
+| **Custom Activity** | Writes an activity of your own on your profile. Connect an application of yours to add pictures and a button. |
+| **Hide Activities** | Keeps the games and apps you pick off your profile while the others still show. Spotify has its own switch in Discord's settings. |
+| **Better Image Editor** | A shelf for your past avatars and banners that remembers how you cropped each one, so an old favorite is always ready to come back. |
+| **Hide Profile Extras** | Calms profiles down. Hides avatar decorations, nameplates, profile frames, effects, colors, name styles and server tags, whichever you choose. It is on the Appearance page, under Declutter. |
+| **Show Hidden Things** | Adds Moderator View to people in a server: their timeout, when they joined, unusual DM activity and other details Discord shows only to moderators. |
+| **Staff Tags** | Puts a tag after the names of a server's owner, admins, managers and moderators, so you know who you are talking to. The wording is yours to change. |
+| **Relationship Notifier** | Tells you when a friend removes you, a request is taken back, or you are removed from a server or group chat, even if Discord was closed at the time. |
+| **Birthdays** | Remembers the birthdays you enter and tells you on the day. `/birthdays` lists who is next. |
+| **Friend Invites** | Creates, lists and revokes friend invite links with `/friend-invites`. |
+| **GitHub Repositories** | Adds a tab to profiles with the repositories of the person's linked GitHub account. |
+
+### Peace, quiet and polish
+
+| Feature | What it does for you |
+|---|---|
+| **Quiet Hours** | Sets Do Not Disturb between two times of the day, or while you play, and puts your status back afterwards. |
+| **Bypass Status** | The people who matter still get through. Pick the friends, channels and servers that may notify you on Do Not Disturb. |
+| **Custom Folder Icons** | Gives a server folder a picture of your own, from a file or a link, at the size you like. |
+| **Silent Leave** | Leaves a group DM without telling the others. |
+| **Instant Settings** | Opens and closes settings without the fade. |
+| **No Animations** | Keeps the typing dots still and stops messages from fading in and out. |
+| **Crash Recovery** | Discord crashed? It is already starting again. |
+
+## Plugins
+
+Everything here is optional. Open **Settings, BetterPhoenix, Plugin Browser**, find what you like and press Install. Each plugin gets only the access it asks for, and its page shows what that is.
+
+### Chat and messages
+
+| Plugin | What it does for you |
+|---|---|
+| **Translate** | Translates a message, whole channels, or what you are about to send, with Google, Microsoft, DeepL, Groq or Kagi. |
+| **Block Keywords** | Hides messages that contain the words or patterns you never want to read. |
+| **No Blocked Messages** | Makes blocked people disappear completely, and ignored people too if you want. |
+| **DeArrow** | Swaps clickbait YouTube titles and thumbnails for honest ones from DeArrow. |
+| **Quick Delete** | Deletes your message without asking whether you are sure. You are sure. |
+| **Message Latency** | Marks messages that took suspiciously long to send with a clock. |
+| **Unsuppress Embeds** | Hides the embeds on a message or brings them back, from the message menu. |
+| **Valid User** | Turns `@unknown-user` mentions back into names. |
+| **View Raw** | Shows a message's raw text and JSON. |
+
+### Writing and sending
+
+| Plugin | What it does for you |
+|---|---|
+| **Text Replace** | Find and replace for everything you send, using your own rules. |
+| **Fix Embeds** | Rewrites X, Instagram, TikTok and other links so that their embeds work. |
+| **Send Timestamps** | Type `13:37` or `1:37pm` in backticks and everyone sees it in their own time zone. |
+| **Silent Message Toggle** | Sends messages without a notification, always or when they start with a prefix. |
+| **Spoiler Mode** | Marks everything you send as a spoiler while it is on. |
+| **TapTap** | Double-click a message to reply, or your own to edit it. |
+| **Quick Mention** | Adds a mention shortcut to the message menu. |
+| **Ctrl Enter Send** | `Enter` starts a new line and `Ctrl+Enter` sends. No more half-finished messages. |
+| **Send and Forget** | Forward a message and stay in the channel you are in. |
+| **Hide Composer Buttons** | Clears buttons you never press out of the message bar, such as Gift and Voice Message. |
+
+### GIFs, emoji and images
+
+| Plugin | What it does for you |
+|---|---|
+| **GIF Names** | Name a GIF once, then send it by typing `:name:`. |
+| **GIF Paste** | Puts the GIF you pick into the message box, so you can add words before it goes out. |
+| **GIF Shuffle** | Sends a random favorite GIF and lets fate do the talking. |
+| **Favorite Anything** | Adds the GIF favorite star to images, image links and videos. |
+| **Emoji Spam** | Reacts with a whole series of emojis, or spells a word in letters. |
+| **More Quick Reactions** | Fits more of your reactions into the bar that appears over a message. |
+| **Always Super** | Makes every reaction you add a super reaction. |
+| **Blur NSFW** | Blurs images, videos and GIFs in NSFW channels until you click them. |
+| **Reverse Image Search** | Looks up where an image came from. |
+| **View Icons** | Copy or save an avatar you have opened. |
+
+### Voice and calls
+
+| Plugin | What it does for you |
+|---|---|
+| **Call Timer** | Shows how long you have been in a call. |
+| **Voice Indicator** | Puts a speaker icon next to anyone who is in a voice channel you can see. |
+| **Ignore Calls** | Silences calls from the people you pick, or from everyone. |
+| **No Accidental Calls** | Hides the call buttons at the top of a DM, so a stray click never rings anyone. |
+| **Double Click Voice Channel** | Joins a voice channel on a double click instead of a single one. |
+| **Disable Call Idle** | Stops Discord from ending a DM call after three minutes alone, or moving you for being idle. |
+| **Bigger Stream Preview** | Opens the preview of someone's stream at full size. |
+| **Stream Codec Selector** | Chooses the video and audio codecs your streams prefer. |
+
+### Servers and channels
+
+| Plugin | What it does for you |
+|---|---|
+| **Better Folders** | Opens server folders in a column of their own beside the server list. |
+| **Plain Folder Icons** | Shows a simple folder in place of a grid of tiny server icons. |
+| **Pin DMs** | Sorts your DMs into colored categories you can collapse. |
+| **Read All** | One button, every server read. |
+| **Collapse Channels** | Folds the channel list away when you want the room, and back when you don't. |
+| **Typing Indicator** | Shows which channels someone is typing in, right in the channel list. |
+| **Server Details** | Adds Server Info to a server's menu, including which friends, blocked and ignored people are in it. |
+| **Member Count** | Shows how many members a server has, and how many are online, when you hover over it. |
+| **Server List Indicators** | Counts your online friends and your servers under Home. |
+| **New Guild Settings** | Applies your favorite mute and notification settings to every server you join. |
+
+### People and activity
+
+| Plugin | What it does for you |
+|---|---|
+| **Platform Indicators** | Shows whether someone is on desktop, mobile, web or a console. |
+| **Show Me Your Name** | Shows usernames next to nicknames, for servers where everyone is called "bean". |
+| **Show Timeout Duration** | Counts down the time left on someone's timeout beside their name. |
+| **Global Badges** | Shows badges from other Discord client mods on profiles. |
+| **Always Expand Roles** | Opens the full role list on every profile. |
+| **Copy User URLs** | Copies a link to someone's profile. |
+| **Spotify Tweaks** | Keeps Spotify playing while you talk and visible while you are idle, and can offer Listen Along without Premium. |
+| **Game Activity Toggle** | Adds a button next to Mute that shows or hides your game. `Shift`+click does the same for Spotify. |
+
+### Privacy and notifications
+
+| Plugin | What it does for you |
+|---|---|
+| **No Telemetry** | Blocks Discord's analytics events and client metrics. |
+| **Silent Typing** | Write, rewrite and reconsider without anyone seeing that you are typing. |
+| **Clear URLs** | Strips tracking parameters from the links you send and receive. |
+| **Anonymise File Names** | Gives your uploads new names, so nobody has to see `final_FINAL_v7.png`. |
+| **Session Notifier** | Tells you when your account signs in on a new device. |
+| **Notification Volume** | Turns down pings, ringing and Discord's other app sounds. |
+| **No Pending Count** | Hides the badge counts of friend requests and message requests. |
+| **Questify** | Tells you about new and finished quests, and hides the ones you don't want. |
+
+### Look and feel
+
+| Plugin | What it does for you |
+|---|---|
+| **Font Changer** | Changes the font Discord uses. |
+| **Desktop Themes** | Adds three ready-made looks: Midnight, Catppuccin Mocha and Catppuccin Latte. |
+| **No F1** | Stops `F1` from opening Discord's help page when you were aiming for `Esc`. |
+
+## Write your own
+
+A plugin can be a single JavaScript file. Install it from a file or a link on the Plugins page, open **Edit Code** to change it, and it reloads when you save. `Ctrl+Shift+X` shows what it logs. Your plugins get only the permissions they declare, the same as everyone else's.
 
 ## Good to know
 
-- Discord Phoenix is in early access and changes often. When a Discord update gets ahead of BetterPhoenix, the parts that no longer fit turn off by themselves and the rest keeps working. If Discord misbehaves, turn plugins off, or use the **BetterPhoenix (access gate only)** shortcut until an update ships.
-- Client mods are against Discord's Terms of Service. Use BetterPhoenix at your own risk.
-- BetterPhoenix runs inside Discord with your logged-in session. Only install plugins you trust.
+- **Phoenix is in early access and changes often.** When an update gets ahead of BetterPhoenix, the parts that no longer fit switch off until a new version ships. If Discord won't start properly, use the **BetterPhoenix (access gate only)** shortcut in the Start menu, which starts it without any plugins.
+- **Client mods are against Discord's Terms of Service.** Use BetterPhoenix at your own risk.
+- **Plugins run inside Discord, with your account signed in.** Only install ones you trust, above all from repositories you add yourself.
+- **Need help?** Open **Settings, BetterPhoenix, Help** and join the server from there.
 - This repository holds the releases only.
 
 ## Credits
 
-BetterPhoenix is a fork of [Sunbird](https://github.com/sunbird-tools/sunbird) by sunbird-tools, licensed under [EUPL-1.2](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12). Plugins are by their authors, named on each plugin's page in BetterPhoenix, and several are based on plugins from Vencord, Equicord and Valenced.
+BetterPhoenix is a fork of [Sunbird](https://github.com/sunbird-tools/sunbird) by sunbird-tools, licensed under [EUPL-1.2](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12). Plugins are by their authors, named on each plugin's page in BetterPhoenix, and several are based on plugins from Vencord, Equicord and Valenced. The themes in the Theme Browser come from Ultracord.
 
-Not affiliated with Discord.
+<div align="center">
+<br>
+<sub>Not affiliated with Discord.</sub>
+</div>
