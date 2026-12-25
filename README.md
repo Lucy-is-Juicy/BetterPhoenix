@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-  <img src="assets/logo-light.svg" width="112" alt="BetterPhoenix logo">
-</picture>
+<img src="assets/icon.png" width="128" alt="BetterPhoenix icon">
 
 # BetterPhoenix
 
@@ -272,7 +269,6 @@ A plugin can be a single JavaScript file. Install it from a file or a link on th
 - **Phoenix is in early access and changes often.** When an update gets ahead of BetterPhoenix, the parts that no longer fit switch off until a new version ships. If Discord won't start properly, use the **BetterPhoenix (access gate only)** shortcut in the Start menu, which starts it without any plugins.
 - **Client mods are against Discord's Terms of Service.** Use BetterPhoenix at your own risk.
 - **Plugins run inside Discord, with your account signed in.** Only install ones you trust, above all from repositories you add yourself.
-- **Need help?** Open **Settings, BetterPhoenix, Help** and join the server from there.
 - This repository holds the releases only.
 
 ## Credits
