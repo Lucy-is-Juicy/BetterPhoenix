@@ -6,7 +6,7 @@
 
 **Discord Phoenix, the way you would have built it.**
 
-More than 40 built-in features, over 60 optional plugins and a theme browser,<br>
+More than 50 built-in features, over 60 optional plugins and a theme browser,<br>
 all inside Discord's own settings.
 
 ### [Download for Windows](https://dl.ai-slave.pro/latest/BetterPhoenix-windows-x86_64.zip)
@@ -86,6 +86,9 @@ These come with BetterPhoenix, so there is nothing to install. Flip their switch
 | **Message Link Previews** | A link to a message shows that message right below it, with its author, text and first picture. Only for chats you can open. |
 | **Clean Chat** | Hides the noise between messages: joins, boosts, pins, new threads and follows. |
 | **Hide Media** | Folds away the pictures, files, stickers and link previews of a single message. Only you see the change. |
+| **Reveal Spoilers** | Uncovers every spoiler in a message at once, pictures included. Only you see it. |
+| **Copy File Contents** | Copies the text inside a file someone sent, without downloading it first. |
+| **Jump to Top** | Takes you to the very first message of a channel or chat, from its menu. No more scrolling back three years. |
 | **Voice Messages to Text** | Read a voice message instead of playing it. Uses Groq's Whisper with your own Groq key. |
 | **Voice Download** | Saves a voice message as a file. |
 | **Search Engine** | Makes "Search with Google" open DuckDuckGo, Bing, Brave, Ecosia, Kagi, Startpage or any other site you prefer. |
@@ -97,8 +100,8 @@ These come with BetterPhoenix, so there is nothing to install. Flip their switch
 | **Message Presets** | Your own slash commands for the things you send all the time: text, GIFs or photos. They can pick at random, fill in the date or a name, and ask you for the rest. |
 | **Message Preview** | See how your message will look while you are still typing it. |
 | **Quick Reply** | `Ctrl` and the up or down arrow walk through the chat and reply as you go. Add `Shift` to edit your own messages. No mouse needed. |
-| **No Reply Mention** | Replies start with the ping off. Turn it on for one reply, or choose people and servers to always or never ping. |
-| **Add Attachments** | Forgot the file? Add it to the message you already sent. |
+| **No Reply Mention** | Replies start with the ping off. Turn it on for one reply, or choose people, roles and servers to always or never ping. |
+| **Add Attachments** | Forgot the file? Add it to the message you already sent. Pick files or paste what you copied, up to 500 MB each if your Nitro allows it. |
 | **Silent Edit** | Fixes a message without leaving the "(edited)" mark, by posting the new text and deleting the old message. |
 | **Silent Delete** | Deletes your message so that other people's message loggers keep a blank one. It can also clear your latest messages in a chat, slowly and only after asking, since mass deleting can get an account flagged. |
 | **Unindent** | Code pasted from the middle of a file starts at the left again. |
@@ -129,11 +132,13 @@ These come with BetterPhoenix, so there is nothing to install. Flip their switch
 | **Custom Game Activity** | Shows a game you pick as what you are playing, with an Xbox, PlayStation or phone badge if you want one. Discord's rules may not allow showing a game you are not playing. |
 | **Custom Activity** | Writes an activity of your own on your profile. Connect an application of yours to add pictures and a button. |
 | **Hide Activities** | Keeps the games and apps you pick off your profile while the others still show. Spotify has its own switch in Discord's settings. |
-| **Better Image Editor** | A shelf for your past avatars and banners that remembers how you cropped each one, so an old favorite is always ready to come back. |
+| **Bio Profile Colors** | Profile colors without Nitro. Turns two colors into invisible text to paste into your About Me, and shows the ones others hid in theirs. People need this feature, or Vencord's version of it, to see yours. |
+| **Better Image Editor** | A shelf for your past avatars and banners that remembers how you cropped each one, so an old favorite is always ready to come back. Paste new ones straight in, and crop GIFs without stopping them. |
 | **Hide Profile Extras** | Calms profiles down. Hides avatar decorations, nameplates, profile frames, effects, colors, name styles and server tags, whichever you choose. It is on the Appearance page, under Declutter. |
 | **Show Hidden Things** | Adds Moderator View to people in a server: their timeout, when they joined, unusual DM activity and other details Discord shows only to moderators. |
 | **Staff Tags** | Puts a tag after the names of a server's owner, admins, managers and moderators, so you know who you are talking to. The wording is yours to change. |
 | **Relationship Notifier** | Tells you when a friend removes you, a request is taken back, or you are removed from a server or group chat, even if Discord was closed at the time. |
+| **Mutual Groups** | Lists the group chats you share with someone, from the menu on them, and opens the one you pick. |
 | **Birthdays** | Remembers the birthdays you enter and tells you on the day. `/birthdays` lists who is next. |
 | **Friend Invites** | Creates, lists and revokes friend invite links with `/friend-invites`. |
 | **GitHub Repositories** | Adds a tab to profiles with the repositories of the person's linked GitHub account. |
@@ -143,9 +148,12 @@ These come with BetterPhoenix, so there is nothing to install. Flip their switch
 | Feature | What it does for you |
 |---|---|
 | **Quiet Hours** | Sets Do Not Disturb between two times of the day, or while you play, and puts your status back afterwards. |
+| **One Ping per DM** | Five messages in a row, one notification. The next one comes after you have read the chat, unless a message mentions you. |
+| **Stay Online** | Keeps you Online when you step away from the computer, instead of Idle after ten minutes. If you picked Idle yourself, it stays. |
 | **Bypass Status** | The people who matter still get through. Pick the friends, channels and servers that may notify you on Do Not Disturb. |
 | **Custom Folder Icons** | Gives a server folder a picture of your own, from a file or a link, at the size you like. |
 | **Silent Leave** | Leaves a group DM without telling the others. |
+| **Pause Invites** | Pauses the invites to a server you manage until you say otherwise. Discord's own pause ends after a day. |
 | **Instant Settings** | Opens and closes settings without the fade. |
 | **No Animations** | Keeps the typing dots still and stops messages from fading in and out. |
 | **Crash Recovery** | Discord crashed? It is already starting again. |
